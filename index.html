@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rio's place</title>
+<meta name="claude:search" content="Homepage of Rio, a seven-year-old border collie. Visitors read about Rio, see a typical day and an illustrated album, and press a button to play fetch. A one-page site in black and white, led by a large photo of Rio. Dog profile page, pet website, border collie.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap">
+<style>
+:root{--f:Outfit,"Helvetica Neue",Arial,sans-serif;--sky:#fff;--disc:#fff;--far:#fff;--hill:#000;--deep:#000;--paper:#fff;--ink:#000;--coat:#000;--red:#000}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;color-scheme:light;background:var(--paper);color:var(--ink);font:300 15px/1.65 var(--f);overflow-x:clip}
+h1,h2,h3{font-family:var(--f);font-weight:200;letter-spacing:-.02em;line-height:1.1;margin:0}
+h2{font-size:clamp(20px,2.5vw,23px)}h3{font-size:16px;font-weight:300}p{margin:0;max-width:34em}
+.band{padding:clamp(48px,7vw,88px) max(16px,5vw,calc((100vw - 1240px)/2))}
+svg{display:block}a{color:inherit}:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.note{font-size:13px;margin-top:28px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#head path[fill="var(--coat)"],#runner path[fill="var(--coat)"]{stroke:#fff;stroke-width:5;stroke-linejoin:round}#runner path[fill="var(--coat)"]{stroke-width:3}.land path[fill="var(--far)"]{stroke:#000;stroke-width:3;vector-effect:non-scaling-stroke}.day :focus-visible,footer :focus-visible{outline-color:#fff}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);grid-template-rows:auto 1fr;background:#fff;padding-left:max(16px,5vw,calc((100vw - 1240px)/2))}
+.hero nav{display:flex;flex-wrap:wrap;gap:0 24px;padding-top:12px}
+.hero nav a{display:flex;align-items:center;min-height:44px;font-weight:300;text-decoration:none}.hero nav a:hover{text-decoration:underline}
+.land{position:absolute;inset:auto 0 0;width:100%;height:38%}
+.say{align-self:end;padding:24px 24px clamp(28px,5vw,64px) 0}
+.say h1{font-size:clamp(38px,6.5vw,75px);line-height:.95}
+.say p{font-size:clamp(16px,2vw,19px);line-height:1.5;margin-top:16px}
+.rio{display:block;grid-area:1/2/3/3;width:100%;height:100%;aspect-ratio:1;max-height:92vh;object-fit:cover;object-position:35% 0}
+@media(max-width:600px){.hero{grid-template-columns:minmax(0,1fr)}.hero nav{gap:0 18px}.say{padding:20px 16px 24px 0}.rio{grid-area:auto;margin-left:-16px;margin-left:calc(-1*max(16px,5vw));width:calc(100% + max(16px,5vw))}}
+</style>
+<header class="hero">
+<nav aria-label="Page menu"><a href="#about">About</a><a href="#day">My day</a><a href="#play">Fetch</a><a href="#album">Album</a></nav>
+<div class="say"><h1>Rio</h1><p>Seven-year-old border collie.<br>Still waiting for you to throw the ball.</p></div>
+<img class="rio" src="rio.jpg" alt="Rio the border collie lying on a quilt with a big open-mouthed smile">
+</header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="head" viewBox="0 0 600 640" overflow="visible">
+<path fill="var(--coat)" d="M150 320C70 410 20 520 8 640H592C580 520 530 410 450 320Z"/>
+<path fill="#fff" d="M172 350L128 412 158 408 126 480 160 472 142 550 178 540 176 640H424L422 540 458 550 440 472 474 480 442 408 472 412 428 350Z"/>
+
+<path fill="var(--red)" d="M166 432C240 492 360 492 434 432L446 474C420 494 392 508 366 516L300 606 234 516C208 508 180 494 154 474Z"/>
+
+<g id="ear"><path fill="var(--coat)" d="M158 250C114 170 122 96 168 62 218 80 262 122 276 172Z"/><path fill="#fff" d="M172 190C152 150 154 118 172 96 200 112 222 136 232 160Z"/><path fill="#000" stroke="#fff" stroke-width="4" stroke-linejoin="round" d="M168 62C118 58 84 100 82 158 112 138 160 136 200 86Z"/></g>
+<use href="#ear" transform="matrix(-1 0 0 1 600 0)"/>
+<path fill="var(--coat)" d="M300 116C210 116 148 180 146 266L126 300 152 304 138 340 168 338 162 372 196 370C210 396 230 412 250 422H350C370 412 390 396 404 370L438 372 432 338 462 340 448 304 474 300 454 266C452 180 390 116 300 116Z"/>
+
+<path fill="#fff" d="M300 116C284 116 278 124 278 138 282 190 280 232 262 270 226 302 206 336 214 376 224 424 262 446 300 446S376 424 386 376C394 336 374 302 338 270 320 232 318 190 322 138 322 124 316 116 300 116Z"/>
+
+<path fill="#000" d="M252 384C270 402 330 402 348 384 346 424 326 440 300 440S254 424 252 384Z"/>
+<path fill="#fff" stroke="#000" stroke-width="5" d="M272 404C284 396 316 396 328 404L330 452C330 490 270 490 270 452Z"/><path d="M300 404V456" stroke="#000" stroke-width="5" stroke-linecap="round"/>
+<path fill="none" stroke="var(--coat)" stroke-width="7" stroke-linecap="round" d="M300 352V380M232 372C250 398 286 400 300 380 314 400 350 398 368 372"/>
+<path fill="var(--coat)" d="M262 322C262 302 280 296 300 296S338 302 338 322C338 342 316 358 300 358S262 342 262 322Z"/><path fill="#fff" d="M276 312C282 304 298 304 306 306 298 312 288 314 278 318Z"/>
+</symbol></svg>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:32px 7vw;align-items:start}
+.about p{margin-top:18px}
+dl{margin:0;display:grid}dl div{display:grid;grid-template-columns:7em minmax(0,1fr);gap:12px;padding:16px 0;border-bottom:1px solid #000;align-items:baseline}
+dt{font-weight:300}dd{margin:0;font:300 16px/1.4 var(--f);letter-spacing:-.02em}
+@media(max-width:600px){.about{grid-template-columns:minmax(0,1fr)}dl div{grid-template-columns:5.5em minmax(0,1fr)}}
+</style>
+<main>
+<section class="band about" id="about">
+<div><h2>Hi, I'm Rio</h2>
+<p>Border collies come from the border country between England and Scotland, where they herded sheep. They're famous for crouching low and moving a whole flock with just a stare.</p>
+<p>Rio has a ball instead of sheep. After seven years of practice, that stare now works best on a bag of treats.</p></div>
+<div><dl>
+<div><dt>Name</dt><dd>Rio</dd></div>
+<div><dt>Age</dt><dd>Seven</dd></div>
+<div><dt>Breed</dt><dd>Border collie</dd></div>
+<div><dt>Likes</dt><dd>Balls, big lawns, boiled sweet potato</dd></div>
+<div><dt>Dislikes</dt><dd>The vacuum cleaner, bath time</dd></div>
+<div><dt>Best trick</dt><dd>Catching a frisbee in midair</dd></div>
+</dl><p class="note">Likes, dislikes and best trick are examples.</p></div>
+</section>
+
+<style>
+.day{background:var(--deep);color:#fff}
+.day ol{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.day li{border-top:6px solid #fff;padding-top:16px}.day time{font:300 16px/1.1 var(--f);letter-spacing:-.02em;color:#fff;display:block;margin-bottom:10px}.day li p{margin-top:6px;font-size:15px}
+@media(max-width:760px){.day ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){.day ol{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band day" id="day"><h2>A day with Rio</h2>
+<ol>
+<li><time>07:00</time><h3>Morning walk</h3><p>Checks every smell in the neighborhood. Anything new since yesterday gets a second sniff.</p></li>
+<li><time>13:00</time><h3>Nap by the window</h3><p>Shifts over bit by bit to stay in the sun.</p></li>
+<li><time>18:00</time><h3>Fetch</h3><p>The main event. Pretends not to hear "last one."</p></li>
+<li><time>22:00</time><h3>Family check</h3><p>Looks in every room to make sure everyone is home, and only then lies down.</p></li>
+</ol><p class="note">This daily routine is an example.</p></section>
+
+<style>
+.play{background:var(--sky);padding-bottom:0}
+.play header{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:end}.play header p{margin-top:10px}
+button{font:300 16px/1 var(--f);letter-spacing:-.02em;min-height:44px;padding:0 22px;border:0;border-radius:28px;background:var(--red);color:#fff;cursor:pointer}button:hover{background:#fff;color:#000;box-shadow:inset 0 0 0 3px #000}button:disabled{background:#fff;color:#000;box-shadow:inset 0 0 0 3px #000;cursor:default}
+#field{position:relative;height:270px;margin:20px calc(-1*max(16px,5vw,calc((100vw - 1240px)/2))) 0;overflow:hidden}
+#field>.land{height:70%}
+#dog{position:absolute;left:0;bottom:24px;width:190px}
+#ball{position:absolute;left:0;bottom:34px;width:26px;height:26px;border-radius:50%;background:#fff;border:4px solid #000;box-shadow:0 0 0 2px #fff}
+.leg{transform-box:fill-box;transform-origin:50% 0}
+.run .leg{animation:g .28s infinite alternate ease-in-out}.run .b{animation-direction:alternate-reverse}
+@keyframes g{from{transform:rotate(38deg)}to{transform:rotate(-38deg)}}
+#tail{transform-box:fill-box;transform-origin:100% 80%;animation:w .35s infinite alternate ease-in-out}@keyframes w{to{transform:rotate(14deg)}}
+</style>
+<section class="band play" id="play">
+<header><div><h2>Play fetch with Rio</h2><p id="msg" aria-live="polite">Throw the ball and Rio will bring it back.</p></div><button id="throw">Throw the ball</button></header>
+<div id="field"><svg class="land" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true"><path fill="var(--far)" d="M0 90C240 0 420 40 640 90S1020 100 1200 30V300H0Z"/><path fill="var(--hill)" d="M0 150C300 110 700 180 1200 130V300H0Z"/></svg>
+<div id="ball"></div>
+<svg id="dog" viewBox="0 0 220 150" role="img" aria-label="Rio running">
+<symbol id="runner" viewBox="0 0 220 150" overflow="visible">
+<g id="tail"><path fill="var(--coat)" d="M52 72C30 74 12 60 6 34 24 48 40 50 58 54Z"/><path stroke="#000" stroke-width="2.5" stroke-linejoin="round" fill="#fff" d="M6 34C8 46 14 56 22 63L28 48C20 45 12 40 6 34Z"/></g>
+<g fill="#000" stroke="#fff" stroke-width="3"><path class="leg" d="M56 84H74L70 142H58Z"/><path class="leg b" d="M132 88H146L144 142H133Z"/></g>
+<path fill="var(--coat)" d="M44 66C50 44 86 48 112 48 136 46 156 44 164 60 170 88 152 104 128 102 104 98 88 100 68 100 48 98 38 84 44 66Z"/>
+<path fill="#fff" d="M140 44L168 52C174 78 166 98 148 106L146 96 136 102 138 88 128 90 134 74 126 72Z"/>
+<g><path class="leg b" fill="var(--coat)" d="M46 84H68L62 142H50Z"/><path class="leg" stroke="#000" stroke-width="2" fill="#fff" d="M142 90H156L154 142H143Z"/></g>
+<path fill="#000" stroke="#fff" stroke-width="4" stroke-linejoin="round" d="M150 28C142 12 146 4 154 2 164 8 170 18 170 28Z"/>
+<path fill="var(--coat)" d="M142 46C142 26 158 18 174 20 188 22 192 32 194 40L206 46C210 56 200 62 188 62 170 68 144 66 142 46Z"/>
+<path stroke="#000" stroke-width="2.5" stroke-linejoin="round" fill="#fff" d="M182 23C186 32 184 40 180 46 178 56 184 62 190 62 202 62 210 56 206 46L194 40C192 32 190 26 182 23Z"/>
+<circle cx="207" cy="46" r="5" fill="var(--coat)"/><circle cx="175" cy="37" r="4.5" fill="#fff"/><circle cx="176" cy="37" r="2.4"/>
+<path fill="var(--red)" d="M142 54C148 66 160 68 170 66L168 76C154 78 142 72 136 62Z"/>
+</symbol><use href="#runner" width="220" height="150"/></svg></div>
+</section>
+
+<style>
+.album ul{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.album li svg{width:100%;aspect-ratio:4/5;border-radius:10px;border:3px solid #000}.album h3{margin-top:14px}
+@media(max-width:600px){.album ul{grid-template-columns:minmax(0,1fr)}.album li svg{aspect-ratio:5/4}}
+</style>
+<section class="band album" id="album"><h2>Photo album</h2>
+<ul>
+<li><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Rio leaping after a frisbee in a field"><path fill="#fff" d="M0 0H400V500H0Z"/><circle cx="110" cy="250" r="75" fill="#000"/><path fill="#fff" stroke="#000" stroke-width="4" d="M0 310C120 260 260 290 400 240V500H0Z"/><path fill="#000" d="M0 360C140 330 280 370 400 330V500H0Z"/><ellipse cx="200" cy="395" rx="95" ry="9" fill="#fff"/><ellipse cx="318" cy="130" rx="38" ry="10" fill="#000" transform="rotate(-14 318 130)"/><g transform="rotate(-24 200 260)"><use href="#runner" x="60" y="170" width="280" height="191"/></g></svg><h3>Frisbee at sunset</h3></li>
+<li><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Rio at the beach"><path fill="#fff" d="M0 0H400V500H0Z"/><path fill="#fff" stroke="#000" stroke-width="4" d="M40 120C50 90 90 90 100 108 124 96 146 108 146 126H40ZM270 80C280 58 310 58 318 72 340 64 356 74 356 88H270Z"/><path fill="#000" d="M0 200H400V500H0Z"/><path fill="#fff" d="M0 270C80 255 140 285 220 270S340 260 400 275V320H0Z"/><path fill="#fff" d="M0 350C120 320 260 350 400 325V500H0Z"/><use href="#head" x="55" y="175" width="310" height="331"/><g fill="#000"><circle cx="169" cy="308" r="14"/><circle cx="251" cy="308" r="14"/></g><g fill="#fff"><circle cx="169" cy="308" r="10"/><circle cx="251" cy="308" r="10"/></g><circle cx="169" cy="308" r="5"/><circle cx="251" cy="308" r="5"/><g fill="#fff"><circle cx="166" cy="304" r="3"/><circle cx="248" cy="304" r="3"/></g></svg><h3>A day at the beach</h3></li>
+<li><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Rio asleep under a blanket on a moonlit night"><path fill="#000" d="M0 0H400V500H0Z"/><path fill="#000" d="M205 50H365V215H205Z"/><circle cx="325" cy="91" r="26" fill="#fff"/><path d="M285 50V215M205 132H365" stroke="#fff" stroke-width="8"/><path fill="none" stroke="#fff" stroke-width="10" d="M205 50H365V215H205Z"/><use href="#head" x="30" y="150" width="340" height="363"/><path d="M137 296Q155 310 173 296M227 296Q245 310 263 296" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path fill="#fff" stroke="#000" stroke-width="5" d="M0 425C110 385 290 385 400 425V500H0Z"/><path d="M0 455C110 415 290 415 400 455" fill="none" stroke="#000" stroke-width="9"/></svg><h3>Good night, Rio</h3></li>
+</ul><p class="note">These drawings are holding the spot until more photos of Rio arrive.</p></section>
+</main>
+
+<style>
+footer a:hover{text-decoration:none}footer{background:var(--hill);color:#fff;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}footer p{font:200 clamp(18px,2vw,20px)/1.2 var(--f);letter-spacing:-.02em}footer a{display:flex;align-items:center;min-height:44px;font-weight:300}
+.hero~footer{padding-block:36px;background:var(--deep)}
+</style>
+<footer class="band"><p>Thanks for stopping by. See you soon!</p><a href="#">Back to top</a></footer>
+
+<script>{
+const $=i=>document.getElementById(i),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const field=$('field'),dog=$('dog'),ball=$('ball'),btn=$('throw'),msg=$('msg');let n=0;
+const home=()=>Math.max(8,field.clientWidth*.06),D=190;
+const rest=()=>{dog.style.transform=`translateX(${home()}px)`;ball.style.transform=`translateX(${home()+D+6}px)`};
+rest();const ro=new ResizeObserver(()=>{if(!btn.disabled)rest()});ro.observe(field);
+const lines=['Got it! One more?','Throw it farther this time!','Not tired at all. Honest.','I\'ll guard the ball. Actually, throw it again!'];
+btn.addEventListener('click',async()=>{
+  btn.disabled=true;
+  if(!still){
+    msg.textContent='Rio is off!';
+    const a=home(),s=a+D+6,far=Math.max(s+20,field.clientWidth-40),to=far-D+10,run=Math.max(700,(to-a)*1.6);
+    const T=(x,y=0)=>`translate(${x}px,${y}px)`;
+    const fly=ball.animate([{transform:T(s),easing:'cubic-bezier(.2,.6,.6,1)'},{transform:T((s+far)/2,-150),easing:'cubic-bezier(.4,0,.8,.4)'},{transform:T(far)}],{duration:900,fill:'forwards'});
+    dog.classList.add('run');
+    const go=dog.animate([{transform:T(a)},{transform:T(to)}],{duration:run,delay:250,easing:'ease-in-out',fill:'both'});
+    await Promise.all([fly.finished,go.finished]);
+    const back={duration:run,easing:'ease-in-out',fill:'forwards'};
+    const g2=dog.animate([{transform:T(to)+' scaleX(-1)'},{transform:T(a)+' scaleX(-1)'}],back);
+    const b2=ball.animate([{transform:T(to-14,-56)},{transform:T(a-14,-56)}],back);
+    await g2.finished;dog.classList.remove('run');
+    [fly,go,g2,b2].forEach(x=>x.cancel());rest();
+  }
+  n++;msg.textContent=`${lines[(n-1)%lines.length]} (Fetches: ${n})`;btn.disabled=false;
+});
+}</script>
+</body>
+</html>
